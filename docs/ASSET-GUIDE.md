@@ -9,7 +9,7 @@ public/assets/
 │       ├── artifact.webp      # 主图 759×746，透明底
 │       ├── detail-01.webp     # 器身与圆腹，640×480
 │       ├── detail-02.webp     # 鱼鳍形足与陶裂，640×480
-│       └── （待接入）digital-human.mp4 / poster.webp / subtitle.vtt
+│       └── digital-human.mp4 / poster.webp（已接入；字幕可选）
 ├── series/                    # 系列抽屉中其他四件的缩略图
 │   ├── yucong.webp
 │   ├── taogui.webp
@@ -68,9 +68,9 @@ docs/source/
 
 如需新增局部：放入 `public/assets/artifacts/taoding/`，在 `taoding.json` 的 `sections[].details[]` 中添加 `src`、`title`、`caption`、`alt`。图片查看器会自动提供放大、拖动和键盘关闭。
 
-### 2.3 数字人口播（待接入）
+### 2.3 数字人口播（已接入）
 
-项目方尚未提供成片、封面、字幕与完整口播文稿；当前 `ip.status = "reserved"`，页面只显示占位屏，不请求视频资源。收到材料后放到：
+项目方尚未提供成片、封面、字幕与完整口播文稿；当前 `ip.status = "ready"`，页面显示数字人视频与封面。替换视频或补充字幕时放到：
 
 ```text
 public/assets/artifacts/taoding/digital-human.mp4
