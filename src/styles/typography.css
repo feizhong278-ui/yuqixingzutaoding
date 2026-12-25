@@ -1,0 +1,682 @@
+/* ============================================================
+   良渚灵韵 — Chinese-first typographic hierarchy
+   Huiwen Mincho: page-level column titles, cultural story leads / quotes
+   Noto Serif Medium: second-level headings, artifact names
+   Noto Serif Regular: archive body
+   Noto Sans Medium: functional buttons
+   Noto Sans Regular: top navigation, basic parameters, auxiliary copy
+   ============================================================ */
+
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  letter-spacing: 0.012em;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+strong,
+b {
+  font-weight: 500;
+}
+
+/* ---- Level 1: Huiwen Mincho ------------------------------------------------ */
+.home__headline,
+.home-entry__title,
+.memory-hero h1,
+.archive-header h2,
+.archive-outro h2,
+.not-found h1,
+.series-drawer__title,
+.intro__line,
+.ip-transcript__title,
+.home__sub,
+.memory-hero__lead,
+.story-hero__tagline,
+.ip-quote,
+.archive-quote,
+.invite-sheet__quote {
+  font-family: var(--font-ming);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+
+.home__headline {
+  font-size: clamp(2.05rem, 4.7vw, 4.35rem);
+  line-height: 1.42;
+  letter-spacing: 0.1em;
+}
+
+.home-entry__title {
+  font-size: clamp(1.25rem, 1.7vw, 1.55rem);
+  line-height: 1.4;
+  letter-spacing: 0.07em;
+}
+
+.home__sub {
+  font-size: clamp(0.9rem, 0.4vw + 0.78rem, 1rem);
+  line-height: 1.95;
+  letter-spacing: 0.09em;
+}
+
+.memory-hero h1 {
+  font-size: clamp(2.35rem, 4.5vw, 3.7rem);
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+}
+
+.memory-hero__lead {
+  font-size: clamp(1rem, 1.5vw, 1.22rem);
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: 0.1em;
+}
+
+.archive-header h2 {
+  font-size: clamp(1.9rem, 3.25vw, 2.7rem);
+  line-height: 1.28;
+  letter-spacing: 0.08em;
+}
+
+.archive-outro h2 {
+  line-height: 1.5;
+  letter-spacing: 0.07em;
+}
+
+.not-found h1 {
+  font-size: clamp(1.95rem, 4.5vw, 3.2rem);
+  line-height: 1.45;
+  letter-spacing: 0.08em;
+}
+
+.series-drawer__title {
+  font-size: clamp(1.85rem, 3.5vw, 2.35rem);
+  line-height: 1.3;
+  letter-spacing: 0.09em;
+}
+
+.intro__line {
+  font-weight: 400;
+  letter-spacing: 0.12em;
+}
+
+.story-hero__tagline {
+  font-size: clamp(1rem, 1.3vw, 1.25rem);
+  line-height: 1.8;
+  letter-spacing: 0.1em;
+}
+
+.ip-quote {
+  font-size: clamp(1.05rem, 1.4vw, 1.32rem);
+  line-height: 1.88;
+  letter-spacing: 0.07em;
+}
+
+.archive-quote {
+  font-size: clamp(1.05rem, 1.65vw, 1.3rem);
+  line-height: 1.88;
+  letter-spacing: 0.06em;
+}
+
+.ip-transcript__title {
+  font-size: 18px;
+  line-height: 1.75;
+  letter-spacing: 0.06em;
+}
+
+/* ---- Level 2: artifact names and second-level titles (Noto Serif Medium) --- */
+.home__object-name,
+.story-hero h1,
+.overview-name,
+.memory-hero__artifact-name,
+.ip-name h2,
+.ip-placeholder__name,
+.series-item__name,
+.lightbox__title,
+.memory-section-head h2,
+.memory-card__title,
+.create-entry__title,
+.letter-invite h2,
+.memory-empty h3,
+.memory-local-note h3,
+.memory-detail h2,
+.memory-detail__letter-head h3,
+.memory-detail__letter-empty h3,
+.composer__head h2,
+.backup__head h2,
+.confirm-dialog__title,
+.studio-config__intro h2,
+.studio-result__rail h2,
+.section-heading h3,
+.section-heading__number,
+.ip-transcript__heading,
+.archive-pending__copy h3,
+.letter-choice__title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+}
+
+.home__object-name {
+  font-size: clamp(1.9rem, 4.4vw, 3.35rem);
+  line-height: 1.18;
+  letter-spacing: 0.14em;
+}
+
+.story-hero h1 {
+  font-size: clamp(2.75rem, 6.2vw, 5rem);
+  line-height: 1.12;
+  letter-spacing: 0.12em;
+}
+
+.overview-name {
+  font-size: clamp(1.6rem, 2.65vw, 2.05rem);
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+}
+
+.memory-hero__artifact-name {
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.ip-name h2 {
+  font-size: clamp(2.3rem, 4.1vw, 3.4rem);
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+}
+
+.memory-section-head h2 {
+  font-size: clamp(1.6rem, 2.5vw, 2.05rem);
+  line-height: 1.45;
+  letter-spacing: 0.07em;
+}
+
+.memory-card__title {
+  font-size: clamp(1.3rem, 1.9vw, 1.62rem);
+  line-height: 1.5;
+  letter-spacing: 0.055em;
+}
+
+.create-entry__title {
+  font-size: clamp(1.2rem, 1.75vw, 1.45rem);
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+}
+
+.letter-invite h2 {
+  font-size: clamp(1.55rem, 2.7vw, 2.2rem);
+  line-height: 1.6;
+  letter-spacing: 0.07em;
+}
+
+.memory-empty h3 {
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.memory-local-note h3 {
+  font-weight: 500;
+}
+
+.memory-detail h2,
+.memory-detail__letter-head h3,
+.memory-detail__letter-empty h3,
+.composer__head h2,
+.backup__head h2,
+.confirm-dialog__title {
+  line-height: 1.45;
+  letter-spacing: 0.07em;
+}
+
+.section-heading h3 {
+  font-size: clamp(1.45rem, 2.1vw, 1.85rem);
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+}
+
+.section-heading__number {
+  font-family: var(--font-serif);
+  font-weight: 500;
+}
+
+/* Large date numerals are display type, not small supporting metadata. */
+.timeline-year__number,
+.timeline-date__day {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.studio-config__intro h2,
+.studio-result__rail h2 {
+  line-height: 1.5;
+  letter-spacing: 0.07em;
+}
+
+.letter-choice__title {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: 0.035em;
+}
+
+/* Artifact names in English keep the same serif family, one weight lower. */
+.home__object-en,
+.story-hero__latin > span:first-child,
+.overview-english,
+.series-item__english,
+.ip-name span {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+}
+
+.home__object-en {
+  font-size: clamp(10px, 1vw, 13px);
+}
+
+.overview-english {
+  font-weight: 400;
+}
+
+/* ---- Quotes / cultural story leads use Huiwen, not the body serif ---------- */
+.story-hero__tagline,
+.ip-quote,
+.archive-quote,
+.home__sub,
+.memory-hero__lead,
+.ip-transcript__title,
+.invite-sheet__quote {
+  font-family: var(--font-ming);
+}
+
+/* ---- Archive body: Noto Serif Regular ------------------------------------- */
+.overview-copy > p:not(.overview-name):not(.overview-english),
+.section-prose p,
+.archive-pending__lead,
+.ip-transcript__body,
+.memory-detail__letter-excerpt,
+.memory-detail__letter-body,
+.memory-detail__letter-body p {
+  font-family: var(--font-serif);
+  font-weight: 400;
+}
+
+.overview-copy > p:not(.overview-name):not(.overview-english) {
+  font-size: clamp(0.98rem, 0.28vw + 0.92rem, 1.06rem);
+  line-height: 2.05;
+  letter-spacing: 0.015em;
+}
+
+.overview-copy .overview-lead {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 2.02;
+  letter-spacing: 0.015em;
+}
+
+.section-prose p {
+  font-size: clamp(0.96rem, 0.25vw + 0.9rem, 1.03rem);
+  line-height: 2.05;
+  letter-spacing: 0.015em;
+}
+
+.archive-pending__lead {
+  font-size: clamp(0.96rem, 0.25vw + 0.9rem, 1.03rem);
+  line-height: 2.05;
+  letter-spacing: 0.015em;
+}
+
+.ip-transcript__body {
+  font-size: 15px;
+  line-height: 2.02;
+  letter-spacing: 0.012em;
+}
+
+.ip-transcript__heading {
+  font-size: 16px;
+  line-height: 1.65;
+  letter-spacing: 0.075em;
+}
+
+.memory-detail__letter-excerpt,
+.memory-detail__letter-body,
+.memory-detail__letter-body p {
+  line-height: 1.95;
+  letter-spacing: 0.025em;
+}
+
+/* ---- Basic parameters: Noto Sans Regular ----------------------------------- */
+.basic-grid,
+.basic-grid dt,
+.basic-grid dd,
+.basic-note,
+.highlight__value,
+.highlight__label,
+.highlight__value span {
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+
+.basic-grid dt {
+  letter-spacing: 0.06em;
+}
+
+.basic-note {
+  line-height: 1.9;
+}
+
+/* ---- Top navigation: Noto Sans Regular ------------------------------------- */
+.page-bar__back,
+.page-bar__title-cn,
+.page-bar__title-en,
+.series-button,
+.series-button__label,
+.story-tabs,
+.story-tab,
+.story-tab__index,
+.story-tab__title,
+.story-tab__english,
+.studio-bar__back,
+.studio-bar__title span,
+.studio-bar__title em,
+.letter-preview-open {
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+
+.page-bar__title-cn {
+  letter-spacing: 0.12em;
+}
+
+.page-bar__title-en {
+  letter-spacing: 0.18em;
+}
+
+.story-tab__title {
+  letter-spacing: 0.055em;
+}
+
+.story-tab__english {
+  letter-spacing: 0.14em;
+}
+
+.story-tab__index {
+  letter-spacing: 0.05em;
+}
+
+/* ---- Functional buttons: Noto Sans Medium ---------------------------------- */
+.btn,
+.btn *,
+.text-link,
+.memory-detail__action,
+.memory-card__expand,
+.intro__skip,
+.letter-choice__title,
+.letter-preview-open,
+.studio-bar__back,
+.ip-transcript summary,
+.toast {
+  font-family: var(--font-sans);
+  font-weight: 500;
+}
+
+.btn {
+  letter-spacing: 0.1em;
+}
+
+.text-link,
+.memory-detail__action {
+  letter-spacing: 0.03em;
+}
+
+/* ---- Auxiliary notes / captions / labels: Noto Sans Regular ---------------- */
+.eyebrow,
+.label-latin,
+.home__product,
+.home__age,
+.home__footer,
+.home-entry__index,
+.home-entry__english,
+.home-entry__note,
+.brand__tagline,
+.story-hero__kicker,
+.story-hero__latin,
+.story-hero__status,
+.ip-role,
+.ip-footnote,
+.ip-transcript__summary-en,
+.ip-transcript__note,
+.archive-kicker,
+.archive-header__note,
+.archive-toc,
+.archive-toc__label,
+.archive-toc__item,
+.overview-caption,
+.overview-plate__zoom,
+.section-heading__kicker,
+.section-heading__subtitle,
+.detail-figure figcaption,
+.process-list,
+.process-list li,
+.process-list li span,
+.source-list,
+.source-list__index,
+.source-list p,
+.source-list span,
+.archive-pending__note,
+.archive-pending__chapters,
+.archive-outro p,
+.letter-invite__target,
+.letter-invite__copy > p,
+.create-entry__hint,
+.create-entry__index,
+.create-note,
+.memory-local-note p,
+.memory-hero__eyebrow,
+.memory-hero__sub,
+.memory-hero__nfc,
+.memory-hero__artifact-label,
+.memory-hero__artifact-link,
+.memory-hero__artifact-name em,
+.timeline-year__label,
+.timeline-date__month,
+.timeline-date__time,
+.timeline-date__meta,
+.memory-card__meta,
+.memory-card__excerpt,
+.memory-detail__eyebrow,
+.memory-detail__date,
+.memory-detail__mood,
+.memory-detail__notice,
+.memory-detail__letter-head .eyebrow,
+.memory-detail__letter-date,
+.memory-detail__letter-empty p:not(.eyebrow),
+.memory-detail__letter-actions,
+.composer__eyebrow,
+.composer__context,
+.field__label,
+.field__hint,
+.composer__save-note,
+.composer__bar p,
+.backup__head .eyebrow,
+.backup__lead,
+.backup__sections p,
+.backup__meta,
+.backup__note,
+.backup__storage,
+.confirm-dialog__eyebrow,
+.confirm-dialog__message,
+.studio-bar__mode,
+.studio-bar__progress-label,
+.letter-preview-rendering,
+.letter-preview-loading p,
+.studio-config__intro .eyebrow,
+.studio-memory-card__meta,
+.studio-memory-card__lock,
+.letter-choice__hint,
+.studio-result__meta,
+.studio-result__note,
+.studio-notice,
+.series-drawer__lead,
+.series-drawer__foot,
+.series-item__meta,
+.series-item__index,
+.series-item__arrow,
+.series-item__nfc,
+.not-found__copy,
+.not-found__header,
+.video-time,
+.video-foot,
+.video-controls,
+.dialog__close,
+.lightbox__caption,
+.lightbox__zoom,
+.image-viewer__caption,
+.toast {
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+
+.eyebrow {
+  letter-spacing: 0.18em;
+}
+
+.eyebrow__cn {
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+
+.page-bar__title-en,
+.series-item__english,
+.series-drawer__foot-en,
+.home-entry__english,
+.story-hero__latin,
+.page-bar__ellipsis {
+  letter-spacing: 0.18em;
+}
+
+.home__sub {
+  text-shadow: 0 10px 40px rgba(0, 0, 0, 0.22);
+}
+
+/* ---- Home seals / paper marks use the Ming display voice ------------------- */
+.ip-placeholder__seal,
+.letter-seal,
+.invite-sheet__seal,
+.memory-detail__letter-seal,
+.seal {
+  font-family: var(--font-ming);
+  font-weight: 400;
+}
+
+.invite-sheet__brand,
+.memory-hero__artifact-name,
+.memory-card__title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+}
+
+.invite-sheet__title,
+.invite-sheet__quote {
+  font-family: var(--font-ming);
+  font-weight: 400;
+}
+
+/* ---- Intro ---------------------------------------------------------------- */
+.intro__product {
+  font-family: var(--font-serif);
+  font-weight: 500;
+}
+
+.intro__line {
+  font-family: var(--font-ming);
+  font-weight: 400;
+}
+
+.intro__skip {
+  font-family: var(--font-sans);
+  font-weight: 500;
+}
+
+/* ---- Responsive tuning ----------------------------------------------------- */
+@media (min-width: 601px) and (max-width: 900px) {
+  .home__headline {
+    font-size: clamp(2.75rem, 6.6vw, 3.85rem);
+  }
+
+  .home__object-name {
+    font-size: clamp(2rem, 4.8vw, 2.85rem);
+  }
+
+  .story-hero h1 {
+    font-size: clamp(3rem, 8vw, 4.4rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .home__headline {
+    font-size: clamp(1.98rem, 8.4vw, 3.1rem);
+    line-height: 1.4;
+  }
+
+  .home__sub {
+    font-size: 13px;
+  }
+
+  .home__object-name {
+    font-size: clamp(1.75rem, 8.2vw, 2.5rem);
+  }
+
+  .story-hero h1 {
+    font-size: clamp(2.55rem, 10.4vw, 3.9rem);
+  }
+
+  .archive-header h2 {
+    font-size: 1.95rem;
+  }
+
+  .section-heading h3 {
+    font-size: 1.4rem;
+  }
+
+  .memory-hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .memory-section-head h2 {
+    font-size: 1.5rem;
+  }
+
+  .letter-invite h2 {
+    font-size: clamp(1.45rem, 5.6vw, 1.9rem);
+  }
+
+  .create-entry__title {
+    font-size: 1.1rem;
+  }
+
+  .memory-card__title {
+    font-size: 1.35rem;
+  }
+
+  .overview-name {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .home__headline {
+    font-size: clamp(1.9rem, 8.1vw, 2.9rem);
+  }
+
+  .home__object-name {
+    font-size: 1.68rem;
+  }
+}

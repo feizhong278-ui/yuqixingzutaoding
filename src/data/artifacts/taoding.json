@@ -1,0 +1,196 @@
+{
+  "slug": "taoding",
+  "order": 5,
+  "seriesLabel": "NO. 05 / 05",
+  "archiveCode": "LZ · TD 05",
+  "name": "鱼鳍形足陶鼎",
+  "officialName": "鱼鳍形足陶鼎",
+  "englishName": "POTTERY DING WITH FIN-SHAPED LEGS",
+  "englishNameShort": "POTTERY DING",
+  "tagline": "三足承火，陶裂成纹",
+  "summary": "圆腹承火，鱼鳍形足立于三面。陶裂的肌理留在器表，也进入鼎禾的头饰与衣纹；一件陶鼎，把炊煮、礼仪与守护带进今天。",
+  "contentStatus": "pending",
+  "contentNotice": "完整馆藏档案与数字人口播文稿正在整理中。当前页面依据项目方提供的实物图像与相关研究资料，先行呈现器物形态、功能与数字 IP 设定。",
+  "heroLine": "圆腹三足 · 鱼鳍形足",
+  "visual": {
+    "src": "/assets/artifacts/taoding/artifact.webp",
+    "alt": "良渚文化鱼鳍形足陶鼎实物图像",
+    "kind": "photograph",
+    "status": "provided",
+    "note": "项目方提供实物图像 · 研究预览",
+    "pattern": "/assets/patterns/pattern-05.svg",
+    "accent": "#A6613F",
+    "accentName": "陶土橙",
+    "heroDetailSrc": "/assets/artifacts/taoding/detail-02.webp"
+  },
+  "ip": {
+    "name": "鼎禾",
+    "englishName": "DING HE",
+    "gender": "女",
+    "role": "良渚灵韵 · 数字讲解人",
+    "status": "reserved",
+    "voiceStyle": "坚定、明朗，带有工匠武士气质的讲述",
+    "quote": "你好，我是鼎禾。三足承火，陶裂成纹；愿我在火光与陶土之间，陪你看见五千年前的匠心与守护。",
+    "intro": "鼎禾是「良渚灵韵」的数字讲解人，设定为工匠武士。她的造型提取自鱼鳍形足陶鼎的圆腹、鱼鳍形足与陶裂肌理；性格勇敢、坚毅、机敏，手持弓箭，守护家园。数字人口播影像位已预留，影像接入后将在此呈现。",
+    "pendingNote": "数字人口播影像位 · 已预留",
+    "transcriptNote": "完整口播文稿与最终字幕待项目方提供。当前角色设定依据项目方的文化基因研究资料整理。"
+  },
+  "overview": [
+    "鱼鳍形足陶鼎是良渚文化的重要炊煮器，同时也具有礼仪属性。",
+    "圆腹、三足与鱼鳍形足构成它鲜明的轮廓；三足之间的空间，便于在足间生火加热。",
+    "在项目方的文化基因研究中，鱼鳍形足陶鼎与陶裂因子共同构成数字 IP「鼎禾」的造型来源：工匠武士，勇敢、坚毅、机敏。",
+    "本页依据项目方提供的实物图像与研究资料整理，完整馆藏档案与数字人口播文稿待接入。"
+  ],
+  "overviewQuote": "三足承火，陶裂成纹。",
+  "highlights": [
+    {
+      "value": "3",
+      "unit": "足",
+      "label": "圆腹三足，足间可生火"
+    },
+    {
+      "value": "陶裂",
+      "label": "D13 肌理因子，进入 IP 头部与服饰细节"
+    },
+    {
+      "value": "鼎禾",
+      "label": "工匠武士 · 勇敢、坚毅、机敏"
+    },
+    {
+      "value": "05",
+      "unit": "件",
+      "label": "良渚灵韵系列第 5 件"
+    }
+  ],
+  "basicInfo": [
+    {
+      "label": "文物名称",
+      "value": "鱼鳍形足陶鼎"
+    },
+    {
+      "label": "所属时期",
+      "value": "新石器时代 · 良渚文化"
+    },
+    {
+      "label": "文物类别",
+      "value": "陶器 · 炊煮器"
+    },
+    {
+      "label": "文物材质",
+      "value": "陶土"
+    },
+    {
+      "label": "造型特征",
+      "value": "圆腹、三足、鱼鳍形足"
+    },
+    {
+      "label": "装饰/肌理",
+      "value": "陶裂肌理"
+    },
+    {
+      "label": "主要用途",
+      "value": "煮粥、糜、羹等流质食物；祭器、随葬器"
+    },
+    {
+      "label": "文化主题",
+      "value": "饮食生活、礼仪、守护"
+    },
+    {
+      "label": "数字IP",
+      "value": "鼎禾"
+    }
+  ],
+  "basicInfoNote": "以上信息依据项目方提供的实物图像与文化基因研究资料整理；器物的距今、出土地点、尺寸、重量与收藏单位尚待项目方补充，本页不作推断。",
+  "sections": [
+    {
+      "id": "shape",
+      "number": "03",
+      "kicker": "FORM",
+      "title": "器物之形",
+      "subtitle": "圆腹、三足与鱼鳍形足",
+      "paragraphs": [
+        "鱼鳍形足陶鼎是良渚文化的重要炊煮器。圆腹与三足构成器物的基本形体，鱼鳍形足位于三足外侧，形成稳定而立体的轮廓。",
+        "三足之间的空间，便于在足间生火加热。",
+        "器物表面的陶裂肌理，被项目研究提取为 D13 陶裂因子；它既来自陶器的材质与保存状态，也成为后续视觉转译的识别线索。",
+        "本页使用项目方提供的实物图像；器物上的陶裂与修复痕迹在图中清晰可见。"
+      ],
+      "quote": "圆腹、鱼鳍形足，是鼎禾造型的起点。",
+      "diagram": "taoding-form",
+      "diagramSrc": "/assets/artifacts/taoding/artifact.webp",
+      "diagramCaption": "圆腹、三足与鱼鳍形足",
+      "details": [
+        {
+          "src": "/assets/artifacts/taoding/detail-01.webp",
+          "title": "器身与圆腹",
+          "caption": "圆腹、三足的轮廓，以及器物表面的陶裂与修复痕迹。",
+          "alt": "鱼鳍形足陶鼎器身、圆腹与三足局部"
+        },
+        {
+          "src": "/assets/artifacts/taoding/detail-02.webp",
+          "title": "鱼鳍形足与陶裂",
+          "caption": "鱼鳍形足位于三足外侧，陶裂与修复痕迹沿器身延伸。",
+          "alt": "鱼鳍形足陶鼎鱼鳍形足、陶裂与修复局部"
+        }
+      ]
+    },
+    {
+      "id": "function",
+      "number": "04",
+      "kicker": "FUNCTION",
+      "title": "功能之巧",
+      "subtitle": "炊煮、祭祀与守护",
+      "paragraphs": [
+        "鼎是良渚文化重要炊煮器，可用于煮粥、糜、羹等流质食物；同时也具有礼仪属性，可作为祭器和随葬器使用。",
+        "三足结构便于在足间生火加热。",
+        "从日常炊煮到祭器与随葬器，一件陶鼎连接起生活与礼仪，也把守护的意义留给了今天。"
+      ],
+      "quote": "三足之间，承火也承礼。",
+      "diagram": "taoding-fire",
+      "diagramSrc": "/assets/artifacts/taoding/detail-02.webp",
+      "diagramCaption": "三足之间 · 生火加热"
+    },
+    {
+      "id": "gene",
+      "number": "05",
+      "kicker": "RESEARCH",
+      "title": "文化基因",
+      "subtitle": "陶裂与鼎禾",
+      "paragraphs": [
+        "在项目方的文化基因研究中，陶裂被提取为不规则裂纹：通过线条提炼、纹理重构，进入 IP 局部肌理与装饰细节。",
+        "鱼鳍形足陶鼎与陶裂因子共同构成数字 IP「鼎禾」的造型来源：圆腹与鱼鳍形足转译为头部轮廓及两侧装饰，陶裂进入头部与服饰细节。",
+        "鼎禾被设定为工匠武士，具有勇敢、坚毅、机敏的性格；手持弓箭，守护家园。整体色彩取自陶土橙、红褐与灰白。"
+      ],
+      "quote": "陶裂不是缺陷，是守护的纹路。",
+      "diagram": "taoding-crack",
+      "diagramCaption": "陶裂 · 从器物肌理到 IP 细节"
+    },
+    {
+      "id": "meaning",
+      "number": "06",
+      "kicker": "MEANING",
+      "title": "文明之意",
+      "subtitle": "从炊煮到守护",
+      "paragraphs": [
+        "鱼鳍形足陶鼎的当代表达，不是把器物简单拟人化，而是把圆腹、三足、鱼鳍形足与陶裂转译为一种守护的语言。",
+        "鼎禾的手持弓箭与工匠武士身份，回应良渚先民在生活与劳动中形成的勇敢、坚毅、机敏；守护家园，也守护记忆。",
+        "当器物从炊煮走向 IP，从展柜走向数字屏幕，它仍保留着陶土橙、红褐与灰白的温度。"
+      ],
+      "quote": "三足承火，陶裂成纹；守护家园，也守护记忆。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "项目研究资料",
+      "note": "本页器物功能、造型与 IP 设定依据项目方的文化基因研究（表 11、表 29、IP 鼎禾设定）与提供的实物图像整理；官方馆藏档案正文待补。"
+    },
+    {
+      "label": "图像",
+      "note": "鱼鳍形足陶鼎实物图像与「良渚灵韵」标识由项目方提供；两张局部图均由同一张实物图像裁切。"
+    },
+    {
+      "label": "待补",
+      "note": "官方《文物档案.docx》正文、器物尺寸、重量、出土地点、收藏单位、数字人口播文稿与字幕待项目方补充。"
+    }
+  ],
+  "cardAccent": "#A6613F"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "liangzhu-yuqixingzutaoding",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "良渚灵韵 · 鱼鳍形足陶鼎 — 良渚文化数字文物档案与个人记忆体验",
+  "homepage": "https://feizhong278-ui.github.io/yuqixingzutaoding/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/feizhong278-ui/yuqixingzutaoding.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/copy-404.mjs",
+    "preview": "vite preview",
+    "api": "node server/letter.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-sans-sc": "^5.3.2",
+    "@fontsource-variable/noto-serif-sc": "^5.3.2",
+    "idb": "^8.0.3",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.1.4"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

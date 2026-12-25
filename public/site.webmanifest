@@ -1,0 +1,15 @@
+{
+  "name": "良渚灵韵 · 鱼鳍形足陶鼎",
+  "short_name": "鱼鳍形足陶鼎",
+  "description": "三足承火，陶裂成纹。鱼鳍形足陶鼎数字文物档案与个人记忆空间。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171411",
+  "theme_color": "#171411",
+  "icons": [
+    { "src": "assets/brand/app-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/brand/app-icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

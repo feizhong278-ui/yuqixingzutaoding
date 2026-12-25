@@ -1,0 +1,12 @@
+/*
+ * 汇文明朝体 · Huiwen Mincho
+ * Licensed font supplied by the project owner. The public build ships a
+ * glyph-subset WOFF; the complete OTF is preserved in docs/source/fonts.
+ */
+@font-face {
+  font-family: "Huiwen Mincho";
+  src: url("../assets/fonts/huiwen-mincho.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

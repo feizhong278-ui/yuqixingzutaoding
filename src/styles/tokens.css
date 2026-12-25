@@ -1,0 +1,188 @@
+/* ============================================================
+   良渚灵韵 · 时光印记 — Design Tokens
+   A quiet, low-saturation museum palette built around rammed earth,
+   old paper, weathered jade and aged gold.
+   ============================================================ */
+:root {
+  /* — Night / rammed earth — */
+  --night-950-rgb: 18, 16, 13;
+  --night-950: #12100d;
+  --night-900-rgb: 23, 20, 17;
+  --night-900: #171411;
+  --night-850-rgb: 28, 25, 21;
+  --night-850: #1c1915;
+  --night-800-rgb: 33, 29, 24;
+  --night-800: #211d18;
+  --night-700-rgb: 42, 36, 29;
+  --night-700: #2a241d;
+  --night-600-rgb: 53, 44, 34;
+  --night-600: #352c22;
+  --night-500: #423629;
+
+  /* — Paper / clay — */
+  --paper-light-rgb: 250, 244, 231;
+  --paper-50: #f4ede0;
+  --paper-100-rgb: 236, 227, 210;
+  --paper-100: #ece3d2;
+  --paper-200-rgb: 226, 215, 195;
+  --paper-200: #e2d7c3;
+  --paper-300: #d3c5ae;
+  --paper-400: #b9a78a;
+
+  /* — Brand — */
+  --gold-rgb: 178, 153, 108;
+  --gold: #b2996c;
+  --gold-soft: #c8b28b;
+  --gold-deep: #705a3a; /* ink-ochre: small text on paper */
+  --gold-sediment-rgb: 130, 101, 63;
+  --gold-sediment: #82653f;
+  --ochre-rgb: 141, 112, 72;
+  --ochre: #8d7048;
+  --ochre-bright: #a3885e;
+  --jade-rgb: 124, 138, 123;
+  --jade: #7c8a7b;
+  --jade-light: #9ca898;
+  --jade-dark: #546253;
+  --clay: #91674a;
+
+  /* — Ink — */
+  --text-on-dark: #e9dec8;
+  --text-on-dark-soft: #d0c3ac;
+  --text-on-dark-muted: #ab9d85;
+  --text-on-dark-faint: #968870;
+  --text-on-light: #2b251d;
+  --text-on-light-soft: #574c3b;
+  --text-on-light-muted: #6a5c46;
+  --text-on-light-faint: #6f6049;
+
+  /* — Semantic — */
+  --danger-rgb: 139, 68, 54;
+  --danger: #8b4436;
+  --danger-dark-rgb: 176, 92, 70;
+  --danger-dark: #b05c46;
+  --danger-on-dark: #d0907c;
+  --success: #697b61;
+  --success-on-dark: #9ca898;
+
+  /* — Lines — */
+  --ink-rgb: 43, 37, 29;
+  --shadow-rgb: 10, 8, 6;
+  --line-dark: rgba(178, 153, 108, 0.2);
+  --line-dark-strong: rgba(178, 153, 108, 0.4);
+  --line-dark-faint: rgba(178, 153, 108, 0.09);
+  --line-light: rgba(43, 37, 29, 0.15);
+  --line-light-strong: rgba(43, 37, 29, 0.3);
+  --line-light-faint: rgba(43, 37, 29, 0.07);
+
+  /* — Typography — */
+  --font-ming: "Huiwen Mincho", "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-serif: "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-sans: "Noto Sans SC Variable", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-display: var(--font-serif);
+  --font-body: var(--font-sans);
+  /* The series is Chinese-first now: Latin labels follow the role's family. */
+  --font-latin: var(--font-sans);
+
+  --fs-2xs: 0.625rem;
+  --fs-xs: 0.6875rem;
+  --fs-sm: 0.75rem;
+  --fs-label: 0.75rem;
+  --fs-body-sm: 0.875rem;
+  --fs-body: clamp(1rem, 0.32vw + 0.92rem, 1.125rem);
+  --fs-lead: clamp(1.0625rem, 0.55vw + 0.93rem, 1.3125rem);
+  --fs-h4: clamp(1.125rem, 0.5vw + 1rem, 1.3125rem);
+  --fs-h3: clamp(1.375rem, 1vw + 1.1rem, 1.875rem);
+  --fs-h2: clamp(1.875rem, 2.4vw + 1.2rem, 2.875rem);
+  --fs-h1: clamp(2.25rem, 4.4vw + 1.1rem, 4.375rem);
+  --fs-quote: clamp(2.25rem, 5.35vw, 4.85rem);
+  --fs-object: clamp(2.2rem, 6.8vw, 4.1rem);
+  --fs-display: clamp(2.9rem, 9vw, 6rem);
+  --fs-stat: clamp(2.25rem, 4vw, 3.75rem);
+  --fs-number: clamp(3.5rem, 9vw, 7.5rem);
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-display: 400;
+  --weight-title: 500;
+  --weight-body: 400;
+
+  --leading-none: 1;
+  --leading-display: 1.42;
+  --leading-tight: 1.28;
+  --leading-snug: 1.45;
+  --leading-body: 1.88;
+  --leading-loose: 2.05;
+
+  --tracking-tight: -0.015em;
+  --tracking-cn: 0.06em;
+  --tracking-display: 0.08em;
+  --tracking-label: 0.2em;
+
+  /* — Space (4px base) — */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+  --space-11: 10rem;
+
+  /* — Layout — */
+  --content-max: 1280px;
+  --content-narrow: 760px;
+  --page-x: clamp(1.25rem, 4.2vw, 4rem);
+  --header-h: 64px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* — Shape — */
+  --radius-xs: 0px;
+  --radius-sm: 1px;
+  --radius-md: 2px;
+  --radius-sheet: 0px;
+  --radius-round: 999px;
+
+  /* — Shadows (kept soft and sparse) — */
+  --shadow-paper: 0 24px 64px rgba(10, 8, 6, 0.22), 0 1px 5px rgba(10, 8, 6, 0.08);
+  --shadow-soft: 0 16px 48px rgba(10, 8, 6, 0.28);
+  --shadow-inset-dark: inset 0 1px 0 rgba(241, 232, 213, 0.06);
+  --shadow-inset-paper: 0 0 0 1px rgba(43, 36, 27, 0.06), inset 0 0 0 1px rgba(255, 250, 238, 0.28);
+
+  /* — Motion — */
+  --dur-fast: 180ms;
+  --dur: 300ms;
+  --dur-slow: 620ms;
+  --dur-page: 520ms;
+  --dur-ambient: 12s;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-sheet: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* — Texture URLs are injected once by src/main.tsx for base-path safety — */
+  --texture-grain-image: none;
+  --texture-paper-image: none;
+  --texture-earth-image: none;
+
+  color-scheme: dark;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-h: 60px;
+    --page-x: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0.01ms;
+    --dur: 0.01ms;
+    --dur-slow: 0.01ms;
+    --dur-page: 0.01ms;
+    --dur-ambient: 0.01ms;
+  }
+}

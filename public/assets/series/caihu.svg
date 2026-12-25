@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none">
+  <defs>
+    <linearGradient id="pot" x1="250" y1="160" x2="760" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7B17E"/><stop offset=".4" stop-color="#B4895A"/><stop offset=".78" stop-color="#775131"/><stop offset="1" stop-color="#402916"/>
+    </linearGradient>
+    <linearGradient id="potLight" x1="280" y1="240" x2="430" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4DDB8" stop-opacity=".58"/><stop offset=".55" stop-color="#E8C69A" stop-opacity=".12"/><stop offset="1" stop-color="#E8C69A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="potDark" x1="650" y1="360" x2="770" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#432917" stop-opacity=".15"/><stop offset="1" stop-color="#1D1109" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#39271A"/><stop offset="1" stop-color="#2A1A10"/>
+    </linearGradient>
+    <linearGradient id="paintLight" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#E1C89E"/><stop offset="1" stop-color="#B5996F"/>
+    </linearGradient>
+    <clipPath id="clipBody">
+      <path d="M428 303C383 413 257 486 257 612C257 733 360 809 500 809C640 809 743 733 743 612C743 486 617 413 572 303Z"/>
+    </clipPath>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+
+  <ellipse cx="500" cy="875" rx="254" ry="32" fill="#0A0705" opacity=".46" filter="url(#blur)"/>
+
+  <!-- foot -->
+  <path d="M397 802C402 842 435 860 500 860C565 860 598 842 603 802C552 825 448 825 397 802Z" fill="#2B1B0F"/>
+  <path d="M376 842C432 871 568 871 624 842" stroke="#B08A5D" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- neck -->
+  <path d="M410 108C395 166 399 229 428 303L572 303C601 229 605 166 590 108Z" fill="url(#pot)"/>
+  <path d="M414 132C403 190 409 243 432 301" stroke="url(#potLight)" stroke-width="30" stroke-linecap="round" opacity=".5"/>
+  <path d="M565 162C577 216 573 264 557 299" stroke="#3D2615" stroke-opacity=".3" stroke-width="22" stroke-linecap="round"/>
+
+  <!-- mouth -->
+  <ellipse cx="500" cy="108" rx="124" ry="38" fill="url(#pot)"/>
+  <ellipse cx="500" cy="106" rx="92" ry="25" fill="#24150C"/>
+  <ellipse cx="500" cy="106" rx="92" ry="25" stroke="#C79A65" stroke-width="5"/>
+  <path d="M394 97C444 62 564 61 608 96" stroke="#F0D3AB" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- body -->
+  <path d="M428 303C383 413 257 486 257 612C257 733 360 809 500 809C640 809 743 733 743 612C743 486 617 413 572 303Z" fill="url(#pot)"/>
+  <path d="M428 303C383 413 257 486 257 612C257 699 307 759 383 790C333 696 333 583 390 474C417 423 448 359 459 303Z" fill="url(#potLight)"/>
+  <path d="M572 303C617 413 743 486 743 612C743 733 640 809 500 809C603 740 642 648 627 553C615 473 574 402 553 303Z" fill="url(#potDark)"/>
+
+  <!-- tubular lug handles -->
+  <g>
+    <path d="M360 268C352 292 352 326 361 350L391 344C381 321 381 295 388 270Z" fill="url(#pot)" stroke="#3B2517" stroke-opacity=".35" stroke-width="2"/>
+    <ellipse cx="374" cy="270" rx="14" ry="6" fill="#2A190E"/>
+    <path d="M370 276C366 296 366 322 371 340" stroke="#F0D2A8" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/>
+    <path d="M640 268C648 292 648 326 639 350L609 344C619 321 619 295 612 270Z" fill="url(#pot)" stroke="#3B2517" stroke-opacity=".35" stroke-width="2"/>
+    <ellipse cx="626" cy="270" rx="14" ry="6" fill="#2A190E"/>
+    <path d="M630 276C634 296 634 322 629 340" stroke="#D4A977" stroke-opacity=".22" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- painted ceramic bands -->
+  <g clip-path="url(#clipBody)" opacity=".92">
+    <path d="M228 377C356 412 644 412 772 377" stroke="url(#paint)" stroke-width="15"/>
+    <path d="M228 401C357 437 643 437 772 401" stroke="#B95F3C" stroke-width="5"/>
+    <path d="M226 434C360 477 640 477 774 434" stroke="url(#paintLight)" stroke-width="5" opacity=".75"/>
+    <path d="M224 458C362 505 638 505 776 458" stroke="url(#paint)" stroke-width="10"/>
+    <path d="M254 548C377 584 623 584 746 548" stroke="url(#paint)" stroke-width="7" opacity=".8"/>
+    <path d="M236 582C370 625 630 625 764 582" stroke="#A95535" stroke-width="8"/>
+    <path d="M288 654C399 686 601 686 712 654" stroke="url(#paintLight)" stroke-width="4" opacity=".72"/>
+    <path d="M328 697C412 722 588 722 672 697" stroke="url(#paint)" stroke-width="4" opacity=".74"/>
+    <!-- abstract geometric strokes, placeholder decoration only -->
+    <g stroke="url(#paintLight)" stroke-width="4" opacity=".65">
+      <path d="M280 531L302 512L324 531L346 512L368 531"/>
+      <path d="M632 511L654 530L676 511L698 530L720 511"/>
+      <circle cx="500" cy="520" r="24"/>
+      <path d="M500 494V546M474 520H526"/>
+    </g>
+  </g>
+
+  <!-- painted neck bands -->
+  <g opacity=".8">
+    <path d="M422 188C469 201 531 201 578 188" stroke="#B55B39" stroke-width="4"/>
+    <path d="M419 213C467 228 533 228 581 213" stroke="#3A2617" stroke-width="3"/>
+  </g>
+
+  <!-- rim/texture light -->
+  <path d="M369 329C340 399 294 458 276 528" stroke="#F1D6AE" stroke-opacity=".23" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#F0D3AA" opacity=".24">
+    <circle cx="350" cy="470" r="2"/><circle cx="323" cy="565" r="1.5"/><circle cx="404" cy="622" r="1.7"/>
+    <circle cx="611" cy="641" r="1.8"/><circle cx="684" cy="574" r="1.5"/><circle cx="694" cy="712" r="1.7"/>
+    <circle cx="460" cy="745" r="1.4"/><circle cx="542" cy="727" r="1.6"/>
+  </g>
+</svg>

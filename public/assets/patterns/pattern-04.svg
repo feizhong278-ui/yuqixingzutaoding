@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1400" fill="none">
+  <!-- Original ambient motif for 嵌玉漆杯: concentric rings, spirals and jade grains. -->
+  <g stroke="#B2996C" stroke-width="1.1" opacity=".4">
+    <circle cx="700" cy="690" r="510"/>
+    <circle cx="700" cy="690" r="382"/>
+    <circle cx="700" cy="690" r="254"/>
+    <circle cx="700" cy="690" r="132"/>
+    <path d="M700 690C700 620 748 574 812 574C898 574 948 636 948 718C948 828 860 898 746 898C594 898 492 786 492 642C492 460 638 302 816 302C1034 302 1188 486 1188 714C1188 982 964 1192 696 1192C396 1192 178 982 178 690"/>
+    <path d="M1188 714C1188 760 1178 806 1158 850M178 690C178 628 190 566 214 508" opacity=".55"/>
+    <path d="M722 690C722 642 766 606 818 606C886 606 928 660 928 728C928 812 860 872 766 872" opacity=".6"/>
+  </g>
+  <g fill="#9B4A38" opacity=".36">
+    <circle cx="303" cy="664" r="5"/><circle cx="346" cy="548" r="4"/><circle cx="414" cy="454" r="5"/>
+    <circle cx="518" cy="380" r="4"/><circle cx="628" cy="330" r="5"/><circle cx="748" cy="315" r="4"/>
+    <circle cx="872" cy="334" r="5"/><circle cx="994" cy="394" r="4"/><circle cx="1096" cy="484" r="5"/>
+    <circle cx="1158" cy="600" r="4"/><circle cx="1180" cy="728" r="5"/><circle cx="1142" cy="858" r="4"/>
+    <circle cx="1066" cy="972" r="5"/><circle cx="956" cy="1066" r="4"/><circle cx="830" cy="1122" r="5"/>
+    <circle cx="700" cy="1142" r="4"/><circle cx="568" cy="1120" r="5"/><circle cx="440" cy="1062" r="4"/>
+    <circle cx="328" cy="964" r="5"/><circle cx="248" cy="846" r="4"/><circle cx="212" cy="714" r="5"/>
+    <circle cx="328" cy="724" r="3"/><circle cx="398" cy="590" r="4"/><circle cx="544" cy="484" r="3"/>
+    <circle cx="692" cy="440" r="4"/><circle cx="846" cy="462" r="3"/><circle cx="982" cy="548" r="4"/>
+    <circle cx="1072" cy="682" r="3"/><circle cx="1068" cy="828" r="4"/><circle cx="996" cy="954" r="3"/>
+    <circle cx="872" cy="1020" r="4"/><circle cx="716" cy="1038" r="3"/><circle cx="558" cy="998" r="4"/>
+    <circle cx="424" cy="900" r="3"/><circle cx="352" cy="830" r="4"/>
+  </g>
+</svg>
